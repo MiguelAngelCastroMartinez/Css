@@ -1,0 +1,9 @@
+/*--------------------------------------------------------- Pseudoelementos ---------------------------------------------------------*/
+/*Cuando queremos darle estilo a nuestro sitio web, generalmente creamos los elementos en un .html Primero archive y luego diseñe 
+los elementos seleccionados en un .css archivo. ¿Pero qué pasaría si pudiéramos diseñar ciertas partes de un elemento sin agregar más
+HTML?. Por ejemplo, si quisiéramos incluir un emoji antes o después de algún texto de párrafo, pero no quisiéramos incluirlo en 
+nuestro HTML: */
+
+p::after {
+  content: "📂";
+}

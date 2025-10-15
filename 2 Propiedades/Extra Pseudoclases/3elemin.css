@@ -1,0 +1,29 @@
+/*------------------------------------------------------ Elementos infantiles ------------------------------------------------------*/
+/*El :first-child La pseudoclase selecciona el primer hijo directo de un elemento padre. Por ejemplo:*/
+
+li:first-child {
+  border: 2px solid purple;
+}
+
+/*El :last-child La pseudoclase selecciona al último hijo directo de un elemento padre. Por ejemplo:*/
+li:last-child{
+  border: 2px solid rgb(218, 226, 106);
+}
+
+/*Luego está el :nth-child() pseudoclase. Éste se puede aplicar de varias maneras diferentes. Podríamos seleccionar por su posición 
+numérica basada en 1 con algo como :nth-child(5):*/
+ li:nth-child(5){
+    border: 2px solid rgb(138, 240, 124);
+}
+
+/*Además, podemos seleccionar varios elementos secundarios con el nth-child() pseudoclase usando: odd entre paréntesis. Esto diseñará 
+todos los elementos impar:*/
+li:nth-child(odd) {
+  border: 2px solid rgb(1, 5, 223);
+}
+
+/*Además, podemos seleccionar varios elementos secundarios con el nth-child() usando: even entre paréntesis. Esto diseñará todos 
+los elementos par*/
+li:nth-child(even) {
+  border: 2px solid rgb(45, 223, 1);
+}

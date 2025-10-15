@@ -1,0 +1,16 @@
+/*------------------------------------------------------------- Enlaces -------------------------------------------------------------*/
+/*El <a> El elemento de anclaje se utiliza para los enlaces en un sitio web. Algunas de las pseudoclases más comunes están asociadas 
+con enlaces, incluidos :hover y :visited.
+Estilos con el :hover La pseudoclase solo se aplica cuando el cursor se coloca encima del elemento objetivo:*/
+
+a:hover {
+  background-color: rgb(82, 33, 173);
+  color: rgb(255, 255, 255);
+}
+
+button:hover{
+    background-color:cyan;
+    color: rgb(255, 253, 253);
+}
+
+/*Nota: Esto también se puede aplicar a la <button> ¡elemento!*/

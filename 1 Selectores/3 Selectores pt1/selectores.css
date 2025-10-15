@@ -1,0 +1,23 @@
+div{
+    border: 1px solid;
+    text-align: center;
+}
+
+div.line{
+    width: 50px;
+    margin: auto;
+    padding: 10px 0;
+    text-decoration: underline;
+}
+
+#rosas{
+    background-color: red;
+}
+
+#violeta{
+    background-color: violet;
+}
+
+#azucar{
+    background-color: beige;
+}

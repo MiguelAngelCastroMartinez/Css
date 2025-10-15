@@ -1,0 +1,20 @@
+/*------------------------------------------------------------ Entradas ------------------------------------------------------------*/
+/*El <input> El elemento también se puede seleccionar con el :hover pseudoclase:*/
+input:hover {
+  background-color: #c9f1f8;
+}
+
+/**/
+input:checked {
+  outline: 2px solid rgb(117, 243, 174);
+}
+
+input[type="radio"]:checked{
+    outline: 2px solid rgb(248, 146, 146);
+}
+
+/*- :hover → cambia el fondo a verde claro cuando pasas el cursor.
+  - :focus → cambia el fondo y el borde cuando haces clic para escribir.
+  - :checked → se usa para aplicar estilos a elementos que están seleccionados o activados.
+  - transition → suaviza el cambio de color para que se vea más elegante.
+*/

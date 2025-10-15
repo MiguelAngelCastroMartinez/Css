@@ -1,0 +1,16 @@
+/*--------------------------------------------------------- Agregar un icono ---------------------------------------------------------*/
+/*La primera forma es agregar íconos decorativos al final del contenido con hipervínculos que podrían estar dentro de un párrafo de 
+texto:*/
+
+a::after {
+  background-image: url(https://cdn-icons-png.flaticon.com/128/3138/3138387.png);
+  background-size: 10px 10px;
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  content:"";
+  margin-left: 2.5px;
+}
+
+/*<!--Para lo especial content propiedad, utilizamos un conjunto vacío de comillas. En su lugar, estamos utilizando el url() función 
+para introducir una imagen en un icono de enlace externo.-->*/

@@ -1,0 +1,242 @@
+body {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  text-emphasis: center;
+}
+
+header {
+    background-color: #62b2eb;
+    color: rgb(1, 11, 20);
+    padding: 20px;
+    text-align: center;
+    place-items: center;
+}
+
+.navbar{
+    display: flex;
+    gap: 2rem;
+    padding: 1rem 3rem;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 8px 20px rgba(80, 0, 0, 0.25);
+}
+ 
+.navbar a{
+    position: relative;
+    text-decoration: none;
+    color: white;
+    transition: color 0.25s ease;
+}
+
+.navbar a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -3px;
+    height: 2px;
+    background: #1b5f7a;
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.25s ease;
+}
+.navbar a:hover, .navbar a:focus-visible{
+    color: #f5e97f;
+}
+
+.navbar a:hover::after, .navbar a:focus-visible::after{
+    transform: scale(1);
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+img {
+  max-width: 150px;
+  margin-bottom: 10px;
+
+}
+
+.project {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+#about {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+#about h2 {
+  text-align: left;
+  width: 89%;
+  margin-bottom: 10px;
+}
+
+#about img {
+  max-width: 150px;
+  border-radius: 50%;
+}
+
+#about-p {
+  flex: 1;
+  min-width: 100px;
+}
+
+#gif{
+  max-width: 150px;
+  border-radius: 0%;
+  margin-bottom: 10px;
+}
+
+#menu{
+  max-width: 150px;
+  border-radius: 0%;
+  margin-bottom: 10px;
+}
+
+.container{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  height: 200px;
+  gap: 16px;
+  transition: 0.3s;
+}
+
+.container li{
+  position: relative;
+  overflow:hidden;
+  flex: 0 0 80px;
+  border-radius: 50px;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1.2px solid #eee;
+  box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.4), 
+  -2px, -5px, 10px, rgba(0, 0, 0, 0.1);
+}
+
+.container li img{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.container li, .container li img{
+  transition: 0.3s;
+}
+
+.container li, .proyect{
+  transition: 1.5s ease;
+}
+
+.container span{
+  text-align: center;
+  width: 75%;
+}
+
+.container h3{
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 4px;
+  margin-bottom: 3px;
+  white-space: nowrap;
+  color: #eee;
+}
+
+.container p{
+  color: #ddd;
+  font-size: 10px;
+  width: 100%;
+  text-align: justify;
+}
+
+.container li .proyect{
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  color: #fff;
+  padding: 15px;
+  background: linear-gradient(0deg, rgb(0 0 0 / 70%) 10%, 
+  rgb(255 255 255 / 0%) 100%);
+  opacity: 0;
+  visibility: hidden;
+}
+
+.container:hover{
+  gap: 0;
+}
+
+.container li .proyect span{
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: 0px;
+  translate: -50%;
+  scale: 0.85;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.container li:hover{
+  flex: 0 1 260px;
+  scale: 1.1;
+  z-index: 10;
+  opacity: 1;
+}
+
+.container li:hover .proyect{
+  opacity: 1;
+  visibility: visible;
+}
+
+.container li:hover span{
+  scale: 1;
+  opacity: 1;
+  visibility: visible;
+}
+
+.container li:hover a{
+  color: #ddd;
+}
+
+#proyects h2 {
+  text-align: center;
+  width: auto;
+  margin-bottom: 10px;
+}

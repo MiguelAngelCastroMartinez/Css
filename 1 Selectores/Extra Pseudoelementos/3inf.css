@@ -1,0 +1,20 @@
+/*--------------------------------------------- Agregar información sobre herramientas ---------------------------------------------*/
+/*Puedes utilizar pseudoelementos junto con el :hover pseudoclase ¡para crear información sobre herramientas para un elemento! 
+Suponiendo que body tiene un relative posición y a ::before El pseudoelemento tiene un absolute posición:*/
+
+body {
+  position: relative;
+}
+
+a:hover::before {
+  content: "Coincide cuando el usuario interactúa con un elemento mediante un dispositivo señalador, pero no lo activa necesariamente. Generalmente se activa cuando el usuario pasa el cursor sobre un elemento (puntero del ratón).";
+  position: absolute;
+  top: 35px;
+  bottom: 0;
+  width: 15%;
+  height: max-content;
+  border: 2px solid;
+  background-color: lightyellow;
+  color: black;
+  padding: 2px;
+}

@@ -1,0 +1,27 @@
+/*------------------------------------------------ ::primera letra y ::primera línea ------------------------------------------------*/
+/*El ::first-letter y ::first-line Los pseudoelementos seleccionan la primera letra y la primera línea de un fragmento de texto, 
+respectivamente. Por ejemplo, considere el siguiente HTML:
+    <p>Welcome to the world of computing! We are so happy to have you here!</p>
+Si estilizamos esto con CSS usando el ::first-letter y ::first-line pseudoelementos, sería algo como lo siguiente:*/
+
+p {
+  width: 25%;
+}
+
+p::first-letter {
+  font-size: 36px;
+  font-family: 'Gill Sans', sans-serif;
+  text-decoration: underline;
+  text-decoration-color: black;
+  color: #e01a18;
+}
+
+p::first-line {
+  font-size: 1.5em;
+}
+
+/*El párrafo en sí tiene una cuarta parte del ancho de la página. A medida que se cambia el tamaño de la página, los caracteres 
+envueltos en la línea inferior se reducen al tamaño de fuente predeterminado, mientras que la primera línea es 1,5 veces el tamaño 
+de fuente a través de su pseudoelemento.
+Además, diseñamos la primera letra “W” del contenido del párrafo con un pseudoelemento, configurando su font-size to 36px, dándole un 
+font-family, a text-decoration de un subrayado negro y configúrelo en un código hexadecimal para obtener un color rojo elegante.*/
